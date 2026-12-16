@@ -18,6 +18,17 @@ Starting from an end-to-end imitation learning baseline, I progressively investi
 
 The final grasp success rate increased by **55.6 percentage points** across the recorded nine-position evaluations. V5 reused the V4-180K checkpoint and was fine-tuned on the expanded dataset rather than trained from scratch. These results describe performance under the evaluated task conditions; they do not isolate the effect of any individual intervention.
 
+## Experimental Demonstrations
+
+### Autonomous Pick-and-Place (V5)
+
+Real-world autonomous manipulation using the trained
+ACT policy, without human intervention.
+
+https://github.com/user-attachments/assets/af302aec-4cf3-4dca-b46e-3e174702bfa4
+
+
+
 ## 1. Research Workflow and Policy Development
 
 The research pipeline integrates hardware calibration, demonstration collection, data inspection, ACT training, real-world deployment, and failure analysis. Observed failures inform subsequent changes to the dataset and policy training configuration.
